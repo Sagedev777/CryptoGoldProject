@@ -1,0 +1,18 @@
+{
+  "name": "cryptogoldproject",
+  "version": "1.0.0",
+  "description": "CryptoGold Token Project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^3.0.0"
+  }
+}
